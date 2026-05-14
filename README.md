@@ -54,6 +54,10 @@ python evaluator.py --strategy strategies/best_run3.py --rounds 500 --repeat 5
 ├── prompts.py          sistemski prompt za LLM
 ```
 
+## Repozitorij
+
+https://github.com/filipbelina/PrezentacijskiSeminar.git
+
 ## Rezultati
 
 | Izvođenje | mu | Najbolji fitness | Generacija s najboljom jedinkom | Klasa strategije |
